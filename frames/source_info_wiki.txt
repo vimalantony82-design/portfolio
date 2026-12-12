@@ -1,0 +1,634 @@
+== Source Information ==
+
+These frames were extracted from [[File:1055072211_1797073584565526.mp4]] using [https://videotojpg.com videotojpg.com].
+
+=== Suggested {{Information}} template ===
+
+<nowiki>
+{{Information
+|description=Frame extracted from [[File:1055072211_1797073584565526.mp4]]
+|source={{Extracted from|1055072211_1797073584565526.mp4}}
+|date={{According to Exif data}}
+|author=
+|permission=
+|other versions=
+}}
+</nowiki>
+
+=== Extracted frames ===
+
+* [[File:img_00001.jpg]] - frame at 0s
+* [[File:img_00002.jpg]] - frame at 0s26ms
+* [[File:img_00003.jpg]] - frame at 0s53ms
+* [[File:img_00004.jpg]] - frame at 0s79ms
+* [[File:img_00005.jpg]] - frame at 0s105ms
+* [[File:img_00006.jpg]] - frame at 0s132ms
+* [[File:img_00007.jpg]] - frame at 0s158ms
+* [[File:img_00008.jpg]] - frame at 0s184ms
+* [[File:img_00009.jpg]] - frame at 0s211ms
+* [[File:img_00010.jpg]] - frame at 0s237ms
+* [[File:img_00011.jpg]] - frame at 0s263ms
+* [[File:img_00012.jpg]] - frame at 0s289ms
+* [[File:img_00013.jpg]] - frame at 0s316ms
+* [[File:img_00014.jpg]] - frame at 0s342ms
+* [[File:img_00015.jpg]] - frame at 0s368ms
+* [[File:img_00016.jpg]] - frame at 0s395ms
+* [[File:img_00017.jpg]] - frame at 0s421ms
+* [[File:img_00018.jpg]] - frame at 0s447ms
+* [[File:img_00019.jpg]] - frame at 0s474ms
+* [[File:img_00020.jpg]] - frame at 0s500ms
+* [[File:img_00021.jpg]] - frame at 0s526ms
+* [[File:img_00022.jpg]] - frame at 0s553ms
+* [[File:img_00023.jpg]] - frame at 0s579ms
+* [[File:img_00024.jpg]] - frame at 0s605ms
+* [[File:img_00025.jpg]] - frame at 0s632ms
+* [[File:img_00026.jpg]] - frame at 0s658ms
+* [[File:img_00027.jpg]] - frame at 0s684ms
+* [[File:img_00028.jpg]] - frame at 0s711ms
+* [[File:img_00029.jpg]] - frame at 0s737ms
+* [[File:img_00030.jpg]] - frame at 0s763ms
+* [[File:img_00031.jpg]] - frame at 0s789ms
+* [[File:img_00032.jpg]] - frame at 0s816ms
+* [[File:img_00033.jpg]] - frame at 0s842ms
+* [[File:img_00034.jpg]] - frame at 0s868ms
+* [[File:img_00035.jpg]] - frame at 0s895ms
+* [[File:img_00036.jpg]] - frame at 0s921ms
+* [[File:img_00037.jpg]] - frame at 0s947ms
+* [[File:img_00038.jpg]] - frame at 0s974ms
+* [[File:img_00039.jpg]] - frame at 1s
+* [[File:img_00040.jpg]] - frame at 1s26ms
+* [[File:img_00041.jpg]] - frame at 1s53ms
+* [[File:img_00042.jpg]] - frame at 1s79ms
+* [[File:img_00043.jpg]] - frame at 1s105ms
+* [[File:img_00044.jpg]] - frame at 1s132ms
+* [[File:img_00045.jpg]] - frame at 1s158ms
+* [[File:img_00046.jpg]] - frame at 1s184ms
+* [[File:img_00047.jpg]] - frame at 1s211ms
+* [[File:img_00048.jpg]] - frame at 1s237ms
+* [[File:img_00049.jpg]] - frame at 1s263ms
+* [[File:img_00050.jpg]] - frame at 1s289ms
+* [[File:img_00051.jpg]] - frame at 1s316ms
+* [[File:img_00052.jpg]] - frame at 1s342ms
+* [[File:img_00053.jpg]] - frame at 1s368ms
+* [[File:img_00054.jpg]] - frame at 1s395ms
+* [[File:img_00055.jpg]] - frame at 1s421ms
+* [[File:img_00056.jpg]] - frame at 1s447ms
+* [[File:img_00057.jpg]] - frame at 1s474ms
+* [[File:img_00058.jpg]] - frame at 1s500ms
+* [[File:img_00059.jpg]] - frame at 1s526ms
+* [[File:img_00060.jpg]] - frame at 1s553ms
+* [[File:img_00061.jpg]] - frame at 1s579ms
+* [[File:img_00062.jpg]] - frame at 1s605ms
+* [[File:img_00063.jpg]] - frame at 1s632ms
+* [[File:img_00064.jpg]] - frame at 1s658ms
+* [[File:img_00065.jpg]] - frame at 1s684ms
+* [[File:img_00066.jpg]] - frame at 1s711ms
+* [[File:img_00067.jpg]] - frame at 1s737ms
+* [[File:img_00068.jpg]] - frame at 1s763ms
+* [[File:img_00069.jpg]] - frame at 1s789ms
+* [[File:img_00070.jpg]] - frame at 1s816ms
+* [[File:img_00071.jpg]] - frame at 1s842ms
+* [[File:img_00072.jpg]] - frame at 1s868ms
+* [[File:img_00073.jpg]] - frame at 1s895ms
+* [[File:img_00074.jpg]] - frame at 1s921ms
+* [[File:img_00075.jpg]] - frame at 1s947ms
+* [[File:img_00076.jpg]] - frame at 1s974ms
+* [[File:img_00077.jpg]] - frame at 2s
+* [[File:img_00078.jpg]] - frame at 2s26ms
+* [[File:img_00079.jpg]] - frame at 2s53ms
+* [[File:img_00080.jpg]] - frame at 2s79ms
+* [[File:img_00081.jpg]] - frame at 2s105ms
+* [[File:img_00082.jpg]] - frame at 2s132ms
+* [[File:img_00083.jpg]] - frame at 2s158ms
+* [[File:img_00084.jpg]] - frame at 2s184ms
+* [[File:img_00085.jpg]] - frame at 2s211ms
+* [[File:img_00086.jpg]] - frame at 2s237ms
+* [[File:img_00087.jpg]] - frame at 2s263ms
+* [[File:img_00088.jpg]] - frame at 2s289ms
+* [[File:img_00089.jpg]] - frame at 2s316ms
+* [[File:img_00090.jpg]] - frame at 2s342ms
+* [[File:img_00091.jpg]] - frame at 2s368ms
+* [[File:img_00092.jpg]] - frame at 2s395ms
+* [[File:img_00093.jpg]] - frame at 2s421ms
+* [[File:img_00094.jpg]] - frame at 2s447ms
+* [[File:img_00095.jpg]] - frame at 2s474ms
+* [[File:img_00096.jpg]] - frame at 2s500ms
+* [[File:img_00097.jpg]] - frame at 2s526ms
+* [[File:img_00098.jpg]] - frame at 2s553ms
+* [[File:img_00099.jpg]] - frame at 2s579ms
+* [[File:img_00100.jpg]] - frame at 2s605ms
+* [[File:img_00101.jpg]] - frame at 2s632ms
+* [[File:img_00102.jpg]] - frame at 2s658ms
+* [[File:img_00103.jpg]] - frame at 2s684ms
+* [[File:img_00104.jpg]] - frame at 2s711ms
+* [[File:img_00105.jpg]] - frame at 2s737ms
+* [[File:img_00106.jpg]] - frame at 2s763ms
+* [[File:img_00107.jpg]] - frame at 2s789ms
+* [[File:img_00108.jpg]] - frame at 2s816ms
+* [[File:img_00109.jpg]] - frame at 2s842ms
+* [[File:img_00110.jpg]] - frame at 2s868ms
+* [[File:img_00111.jpg]] - frame at 2s895ms
+* [[File:img_00112.jpg]] - frame at 2s921ms
+* [[File:img_00113.jpg]] - frame at 2s947ms
+* [[File:img_00114.jpg]] - frame at 2s974ms
+* [[File:img_00115.jpg]] - frame at 3s
+* [[File:img_00116.jpg]] - frame at 3s26ms
+* [[File:img_00117.jpg]] - frame at 3s53ms
+* [[File:img_00118.jpg]] - frame at 3s79ms
+* [[File:img_00119.jpg]] - frame at 3s105ms
+* [[File:img_00120.jpg]] - frame at 3s132ms
+* [[File:img_00121.jpg]] - frame at 3s158ms
+* [[File:img_00122.jpg]] - frame at 3s184ms
+* [[File:img_00123.jpg]] - frame at 3s211ms
+* [[File:img_00124.jpg]] - frame at 3s237ms
+* [[File:img_00125.jpg]] - frame at 3s263ms
+* [[File:img_00126.jpg]] - frame at 3s289ms
+* [[File:img_00127.jpg]] - frame at 3s316ms
+* [[File:img_00128.jpg]] - frame at 3s342ms
+* [[File:img_00129.jpg]] - frame at 3s368ms
+* [[File:img_00130.jpg]] - frame at 3s395ms
+* [[File:img_00131.jpg]] - frame at 3s421ms
+* [[File:img_00132.jpg]] - frame at 3s447ms
+* [[File:img_00133.jpg]] - frame at 3s474ms
+* [[File:img_00134.jpg]] - frame at 3s500ms
+* [[File:img_00135.jpg]] - frame at 3s526ms
+* [[File:img_00136.jpg]] - frame at 3s553ms
+* [[File:img_00137.jpg]] - frame at 3s579ms
+* [[File:img_00138.jpg]] - frame at 3s605ms
+* [[File:img_00139.jpg]] - frame at 3s632ms
+* [[File:img_00140.jpg]] - frame at 3s658ms
+* [[File:img_00141.jpg]] - frame at 3s684ms
+* [[File:img_00142.jpg]] - frame at 3s711ms
+* [[File:img_00143.jpg]] - frame at 3s737ms
+* [[File:img_00144.jpg]] - frame at 3s763ms
+* [[File:img_00145.jpg]] - frame at 3s789ms
+* [[File:img_00146.jpg]] - frame at 3s816ms
+* [[File:img_00147.jpg]] - frame at 3s842ms
+* [[File:img_00148.jpg]] - frame at 3s868ms
+* [[File:img_00149.jpg]] - frame at 3s895ms
+* [[File:img_00150.jpg]] - frame at 3s921ms
+* [[File:img_00151.jpg]] - frame at 3s947ms
+* [[File:img_00152.jpg]] - frame at 3s974ms
+* [[File:img_00153.jpg]] - frame at 4s
+* [[File:img_00154.jpg]] - frame at 4s26ms
+* [[File:img_00155.jpg]] - frame at 4s53ms
+* [[File:img_00156.jpg]] - frame at 4s79ms
+* [[File:img_00157.jpg]] - frame at 4s105ms
+* [[File:img_00158.jpg]] - frame at 4s132ms
+* [[File:img_00159.jpg]] - frame at 4s158ms
+* [[File:img_00160.jpg]] - frame at 4s184ms
+* [[File:img_00161.jpg]] - frame at 4s211ms
+* [[File:img_00162.jpg]] - frame at 4s237ms
+* [[File:img_00163.jpg]] - frame at 4s263ms
+* [[File:img_00164.jpg]] - frame at 4s289ms
+* [[File:img_00165.jpg]] - frame at 4s316ms
+* [[File:img_00166.jpg]] - frame at 4s342ms
+* [[File:img_00167.jpg]] - frame at 4s368ms
+* [[File:img_00168.jpg]] - frame at 4s395ms
+* [[File:img_00169.jpg]] - frame at 4s421ms
+* [[File:img_00170.jpg]] - frame at 4s447ms
+* [[File:img_00171.jpg]] - frame at 4s474ms
+* [[File:img_00172.jpg]] - frame at 4s500ms
+* [[File:img_00173.jpg]] - frame at 4s526ms
+* [[File:img_00174.jpg]] - frame at 4s553ms
+* [[File:img_00175.jpg]] - frame at 4s579ms
+* [[File:img_00176.jpg]] - frame at 4s605ms
+* [[File:img_00177.jpg]] - frame at 4s632ms
+* [[File:img_00178.jpg]] - frame at 4s658ms
+* [[File:img_00179.jpg]] - frame at 4s684ms
+* [[File:img_00180.jpg]] - frame at 4s711ms
+* [[File:img_00181.jpg]] - frame at 4s737ms
+* [[File:img_00182.jpg]] - frame at 4s763ms
+* [[File:img_00183.jpg]] - frame at 4s789ms
+* [[File:img_00184.jpg]] - frame at 4s816ms
+* [[File:img_00185.jpg]] - frame at 4s842ms
+* [[File:img_00186.jpg]] - frame at 4s868ms
+* [[File:img_00187.jpg]] - frame at 4s895ms
+* [[File:img_00188.jpg]] - frame at 4s921ms
+* [[File:img_00189.jpg]] - frame at 4s947ms
+* [[File:img_00190.jpg]] - frame at 4s974ms
+* [[File:img_00191.jpg]] - frame at 5s
+* [[File:img_00192.jpg]] - frame at 5s26ms
+* [[File:img_00193.jpg]] - frame at 5s53ms
+* [[File:img_00194.jpg]] - frame at 5s79ms
+* [[File:img_00195.jpg]] - frame at 5s105ms
+* [[File:img_00196.jpg]] - frame at 5s132ms
+* [[File:img_00197.jpg]] - frame at 5s158ms
+* [[File:img_00198.jpg]] - frame at 5s184ms
+* [[File:img_00199.jpg]] - frame at 5s211ms
+* [[File:img_00200.jpg]] - frame at 5s237ms
+* [[File:img_00201.jpg]] - frame at 5s263ms
+* [[File:img_00202.jpg]] - frame at 5s289ms
+* [[File:img_00203.jpg]] - frame at 5s316ms
+* [[File:img_00204.jpg]] - frame at 5s342ms
+* [[File:img_00205.jpg]] - frame at 5s368ms
+* [[File:img_00206.jpg]] - frame at 5s395ms
+* [[File:img_00207.jpg]] - frame at 5s421ms
+* [[File:img_00208.jpg]] - frame at 5s447ms
+* [[File:img_00209.jpg]] - frame at 5s474ms
+* [[File:img_00210.jpg]] - frame at 5s500ms
+* [[File:img_00211.jpg]] - frame at 5s526ms
+* [[File:img_00212.jpg]] - frame at 5s553ms
+* [[File:img_00213.jpg]] - frame at 5s579ms
+* [[File:img_00214.jpg]] - frame at 5s605ms
+* [[File:img_00215.jpg]] - frame at 5s632ms
+* [[File:img_00216.jpg]] - frame at 5s658ms
+* [[File:img_00217.jpg]] - frame at 5s684ms
+* [[File:img_00218.jpg]] - frame at 5s711ms
+* [[File:img_00219.jpg]] - frame at 5s737ms
+* [[File:img_00220.jpg]] - frame at 5s763ms
+* [[File:img_00221.jpg]] - frame at 5s789ms
+* [[File:img_00222.jpg]] - frame at 5s816ms
+* [[File:img_00223.jpg]] - frame at 5s842ms
+* [[File:img_00224.jpg]] - frame at 5s868ms
+* [[File:img_00225.jpg]] - frame at 5s895ms
+* [[File:img_00226.jpg]] - frame at 5s921ms
+* [[File:img_00227.jpg]] - frame at 5s947ms
+* [[File:img_00228.jpg]] - frame at 5s974ms
+* [[File:img_00229.jpg]] - frame at 6s
+* [[File:img_00230.jpg]] - frame at 6s26ms
+* [[File:img_00231.jpg]] - frame at 6s53ms
+* [[File:img_00232.jpg]] - frame at 6s79ms
+* [[File:img_00233.jpg]] - frame at 6s105ms
+* [[File:img_00234.jpg]] - frame at 6s132ms
+* [[File:img_00235.jpg]] - frame at 6s158ms
+* [[File:img_00236.jpg]] - frame at 6s184ms
+* [[File:img_00237.jpg]] - frame at 6s211ms
+* [[File:img_00238.jpg]] - frame at 6s237ms
+* [[File:img_00239.jpg]] - frame at 6s263ms
+* [[File:img_00240.jpg]] - frame at 6s289ms
+* [[File:img_00241.jpg]] - frame at 6s316ms
+* [[File:img_00242.jpg]] - frame at 6s342ms
+* [[File:img_00243.jpg]] - frame at 6s368ms
+* [[File:img_00244.jpg]] - frame at 6s395ms
+* [[File:img_00245.jpg]] - frame at 6s421ms
+* [[File:img_00246.jpg]] - frame at 6s447ms
+* [[File:img_00247.jpg]] - frame at 6s474ms
+* [[File:img_00248.jpg]] - frame at 6s500ms
+* [[File:img_00249.jpg]] - frame at 6s526ms
+* [[File:img_00250.jpg]] - frame at 6s553ms
+* [[File:img_00251.jpg]] - frame at 6s579ms
+* [[File:img_00252.jpg]] - frame at 6s605ms
+* [[File:img_00253.jpg]] - frame at 6s632ms
+* [[File:img_00254.jpg]] - frame at 6s658ms
+* [[File:img_00255.jpg]] - frame at 6s684ms
+* [[File:img_00256.jpg]] - frame at 6s711ms
+* [[File:img_00257.jpg]] - frame at 6s737ms
+* [[File:img_00258.jpg]] - frame at 6s763ms
+* [[File:img_00259.jpg]] - frame at 6s789ms
+* [[File:img_00260.jpg]] - frame at 6s816ms
+* [[File:img_00261.jpg]] - frame at 6s842ms
+* [[File:img_00262.jpg]] - frame at 6s868ms
+* [[File:img_00263.jpg]] - frame at 6s895ms
+* [[File:img_00264.jpg]] - frame at 6s921ms
+* [[File:img_00265.jpg]] - frame at 6s947ms
+* [[File:img_00266.jpg]] - frame at 6s974ms
+* [[File:img_00267.jpg]] - frame at 7s
+* [[File:img_00268.jpg]] - frame at 7s26ms
+* [[File:img_00269.jpg]] - frame at 7s53ms
+* [[File:img_00270.jpg]] - frame at 7s79ms
+* [[File:img_00271.jpg]] - frame at 7s105ms
+* [[File:img_00272.jpg]] - frame at 7s132ms
+* [[File:img_00273.jpg]] - frame at 7s158ms
+* [[File:img_00274.jpg]] - frame at 7s184ms
+* [[File:img_00275.jpg]] - frame at 7s211ms
+* [[File:img_00276.jpg]] - frame at 7s237ms
+* [[File:img_00277.jpg]] - frame at 7s263ms
+* [[File:img_00278.jpg]] - frame at 7s289ms
+* [[File:img_00279.jpg]] - frame at 7s316ms
+* [[File:img_00280.jpg]] - frame at 7s342ms
+* [[File:img_00281.jpg]] - frame at 7s368ms
+* [[File:img_00282.jpg]] - frame at 7s395ms
+* [[File:img_00283.jpg]] - frame at 7s421ms
+* [[File:img_00284.jpg]] - frame at 7s447ms
+* [[File:img_00285.jpg]] - frame at 7s474ms
+* [[File:img_00286.jpg]] - frame at 7s500ms
+* [[File:img_00287.jpg]] - frame at 7s526ms
+* [[File:img_00288.jpg]] - frame at 7s553ms
+* [[File:img_00289.jpg]] - frame at 7s579ms
+* [[File:img_00290.jpg]] - frame at 7s605ms
+* [[File:img_00291.jpg]] - frame at 7s632ms
+* [[File:img_00292.jpg]] - frame at 7s658ms
+* [[File:img_00293.jpg]] - frame at 7s684ms
+* [[File:img_00294.jpg]] - frame at 7s711ms
+* [[File:img_00295.jpg]] - frame at 7s737ms
+* [[File:img_00296.jpg]] - frame at 7s763ms
+* [[File:img_00297.jpg]] - frame at 7s789ms
+* [[File:img_00298.jpg]] - frame at 7s816ms
+* [[File:img_00299.jpg]] - frame at 7s842ms
+* [[File:img_00300.jpg]] - frame at 7s868ms
+* [[File:img_00301.jpg]] - frame at 7s895ms
+* [[File:img_00302.jpg]] - frame at 7s921ms
+* [[File:img_00303.jpg]] - frame at 7s947ms
+* [[File:img_00304.jpg]] - frame at 7s974ms
+* [[File:img_00305.jpg]] - frame at 8s
+* [[File:img_00306.jpg]] - frame at 8s26ms
+
+=== Copy-paste source lines ===
+
+[[File:1055072211_1797073584565526.mp4|frame at 0s]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s26ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s53ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s79ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s105ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s132ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s158ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s184ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s211ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s237ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s263ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s289ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s316ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s342ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s368ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s395ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s421ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s447ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s474ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s500ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s526ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s553ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s579ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s605ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s632ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s658ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s684ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s711ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s737ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s763ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s789ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s816ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s842ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s868ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s895ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s921ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s947ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 0s974ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s26ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s53ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s79ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s105ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s132ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s158ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s184ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s211ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s237ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s263ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s289ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s316ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s342ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s368ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s395ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s421ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s447ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s474ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s500ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s526ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s553ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s579ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s605ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s632ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s658ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s684ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s711ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s737ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s763ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s789ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s816ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s842ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s868ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s895ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s921ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s947ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 1s974ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s26ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s53ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s79ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s105ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s132ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s158ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s184ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s211ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s237ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s263ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s289ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s316ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s342ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s368ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s395ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s421ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s447ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s474ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s500ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s526ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s553ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s579ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s605ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s632ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s658ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s684ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s711ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s737ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s763ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s789ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s816ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s842ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s868ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s895ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s921ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s947ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 2s974ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s26ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s53ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s79ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s105ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s132ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s158ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s184ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s211ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s237ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s263ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s289ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s316ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s342ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s368ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s395ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s421ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s447ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s474ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s500ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s526ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s553ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s579ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s605ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s632ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s658ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s684ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s711ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s737ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s763ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s789ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s816ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s842ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s868ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s895ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s921ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s947ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 3s974ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s26ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s53ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s79ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s105ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s132ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s158ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s184ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s211ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s237ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s263ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s289ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s316ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s342ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s368ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s395ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s421ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s447ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s474ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s500ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s526ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s553ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s579ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s605ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s632ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s658ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s684ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s711ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s737ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s763ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s789ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s816ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s842ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s868ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s895ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s921ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s947ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 4s974ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s26ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s53ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s79ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s105ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s132ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s158ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s184ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s211ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s237ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s263ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s289ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s316ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s342ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s368ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s395ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s421ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s447ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s474ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s500ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s526ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s553ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s579ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s605ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s632ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s658ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s684ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s711ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s737ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s763ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s789ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s816ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s842ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s868ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s895ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s921ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s947ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 5s974ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s26ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s53ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s79ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s105ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s132ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s158ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s184ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s211ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s237ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s263ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s289ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s316ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s342ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s368ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s395ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s421ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s447ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s474ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s500ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s526ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s553ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s579ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s605ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s632ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s658ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s684ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s711ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s737ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s763ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s789ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s816ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s842ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s868ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s895ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s921ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s947ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 6s974ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s26ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s53ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s79ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s105ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s132ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s158ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s184ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s211ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s237ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s263ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s289ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s316ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s342ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s368ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s395ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s421ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s447ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s474ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s500ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s526ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s553ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s579ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s605ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s632ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s658ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s684ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s711ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s737ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s763ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s789ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s816ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s842ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s868ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s895ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s921ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s947ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 7s974ms]]
+[[File:1055072211_1797073584565526.mp4|frame at 8s]]
+[[File:1055072211_1797073584565526.mp4|frame at 8s26ms]]

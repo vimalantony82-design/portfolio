@@ -1,0 +1,1 @@
+Place img_00001.jpg through img_00192.jpg in this folder. The HTML loads these paths.
